@@ -4,6 +4,7 @@
 /* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V5 · weakest: R, the hero holds three buttons; the two copy buttons stay unfilled inside the counter so only the whitelist ask is filled */
 /* Hallmark · dismissed 23 · the ember banner strip and the step numerals are the declared full-palette posture, Arcade sets figures in its two inks */
 /* Hallmark · dismissed F6 · counter__ed holds the edition names Java and Bedrock, no figures */
+/* Hallmark · revision: Discord profile link replaces the copy-handle buttons; the comparison table became two numbered lists that continue the whitelist steps at 4 */
 /* Hallmark · swap: the draw's Schedule became the two-player comparison, the prompt gives no times, only two editions */
 @import url("./tokens.css");
 @import url("./base.css");
@@ -30,6 +31,7 @@ h3 { line-height: 1.15; }
 .crt > * { position: relative; z-index: 3; }
 
 /* Press surface */
+a.btn { text-decoration: none; }
 .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-bar) solid var(--color-ink); border-radius: var(--radius-card); background: var(--color-accent); color: var(--color-accent-ink); font: 700 var(--text-md)/1 var(--font-body); white-space: nowrap; cursor: pointer; box-shadow: var(--shadow-card);
   transition: translate var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out); }
 .btn:hover { translate: -2px -2px; box-shadow: 8px 8px 0 var(--color-accent-2); }
@@ -52,7 +54,7 @@ h3 { line-height: 1.15; }
 .top.is-tucked { transform: translateY(calc(-1 * var(--banner-h))); }
 @media (prefers-reduced-motion: reduce) { .top { transition: none; } }
 .banner { background: var(--color-accent); color: var(--color-accent-ink); font-size: var(--text-sm); }
-.banner__in { min-height: var(--banner-h); display: flex; align-items: center; padding-block: var(--space-2xs); }
+.banner__in { min-height: 40px; display: flex; align-items: center; padding-block: var(--space-2xs); }
 .banner a { color: var(--color-accent-ink); font-weight: 700; text-decoration-thickness: var(--rule-bar); }
 .banner a:hover { text-decoration-color: var(--color-paper); }
 .banner a:active { color: var(--color-paper); }
@@ -79,8 +81,10 @@ a.wordmark:active { color: var(--color-accent); }
 .counter__row { display: grid; grid-template-columns: 8rem minmax(0, 1fr) auto; column-gap: var(--space-lg); align-items: center; padding-top: var(--space-lg); padding-bottom: var(--space-2xs); border-top: var(--rule-hair) solid var(--color-rule); }
 .counter__row:first-child { border-top: 0; }
 .counter__ed { font-weight: 900; font-size: var(--text-title); letter-spacing: -0.02em; }
-.counter__what { display: flex; align-items: baseline; gap: var(--space-xs); min-height: 56px; align-self: center; align-items: center; }
-.counter__word { font-weight: 700; font-size: var(--text-lead); color: var(--color-ink-2); }
+.counter__fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--space-xs) var(--space-xl); margin: 0; min-height: 64px; }
+.counter__fields dt { font-size: var(--text-sm); font-weight: 700; color: var(--color-ink-2); }
+.counter__fields dd { margin: 0; font-variant-numeric: tabular-nums; font-weight: 900; font-size: var(--text-title); line-height: 1.2; }
+.counter__fields dd.figure { font-size: 2.5rem; line-height: 1; }
 .counter__status { grid-column: 1 / -1; }
 
 /* Whitelist: three steps across, parted by bars */
@@ -95,21 +99,20 @@ a.wordmark:active { color: var(--color-accent); }
 .steps__list h3 { font-size: var(--text-title); margin-bottom: var(--space-sm); }
 .steps__list p { color: var(--color-ink-2); max-width: 34ch; }
 
-/* Two editions, two players */
-.editions { padding-block: var(--space-xl) var(--section-gap); }
-.duel { width: 100%; border-collapse: separate; border-spacing: 0; table-layout: fixed; }
-.duel thead td { width: 22%; }
-.duel thead th { padding: var(--space-lg); text-align: left; font-family: var(--font-body); font-weight: 900; font-size: var(--text-title); background: var(--color-paper-2); }
-.duel__java { color: var(--color-accent); border-top: calc(var(--rule-bar) * 3) solid var(--color-accent); }
-.duel__bedrock { color: var(--color-accent-2); border-top: calc(var(--rule-bar) * 3) solid var(--color-accent-2); border-left: var(--rule-bar) solid var(--color-paper); }
-.duel tbody th, .duel td { padding: var(--space-md) var(--space-lg); height: 72px; text-align: left; border-bottom: var(--rule-hair) solid var(--color-rule); }
-.duel tbody th { padding-left: 0; font-weight: 700; color: var(--color-ink-2); }
-.duel tbody td { background: var(--color-paper-2); font-size: var(--text-lead); }
-.duel tbody td + td { border-left: var(--rule-bar) solid var(--color-paper); }
-.duel__addr { font-weight: 900; }
-.duel tr.is-lit th, .duel tr.is-lit td { background: var(--color-accent); color: var(--color-accent-ink); }
-.duel tr.is-lit th { padding-left: var(--space-lg); }
-.duel tr.is-lit .figure { color: var(--color-accent-ink); }
+/* Then add the server: two players, two numbered lists */
+.connect { padding-block: var(--space-xl) var(--section-gap); }
+.duel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
+.duel__side { background: var(--color-paper-2); border-radius: var(--radius-card); padding: var(--space-lg) var(--space-xl) var(--space-md); }
+.duel__side--java { border-top: calc(var(--rule-bar) * 3) solid var(--color-accent); }
+.duel__side--bedrock { border-top: calc(var(--rule-bar) * 3) solid var(--color-accent-2); }
+.duel__side h3 { font-size: var(--text-section); margin-bottom: var(--space-md); }
+.duel__side--java h3 { color: var(--color-accent); }
+.duel__side--bedrock h3 { color: var(--color-accent-2); }
+.duel ol { margin: 0; padding: 0; list-style: none; counter-reset: join 3; }
+.duel li { counter-increment: join; position: relative; padding: var(--space-md) 0 var(--space-md) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-lead); line-height: 1.4; color: var(--color-ink-2); }
+.duel li::before { content: counter(join); position: absolute; left: 0; font-weight: 900; color: var(--color-accent); }
+.duel__side--bedrock li::before { color: var(--color-accent-2); }
+.duel b { font-weight: 700; color: var(--color-ink); }
 
 /* Spawn: one big picture */
 .spawn { padding-block: var(--section-gap-l) var(--section-gap); }
@@ -149,22 +152,20 @@ a.wordmark:active { color: var(--color-accent); }
   .steps__list li, .steps__list li:first-child, .steps__list li:last-child { padding: var(--space-xl) 0 0; border-left: 0; border-top: var(--rule-bar) solid var(--color-rule); }
   .steps__list li:first-child { border-top: 0; padding-top: 0; }
   .shot { aspect-ratio: 4 / 3; }
+  .hero { min-height: 0; padding-block: var(--space-xl) var(--space-2xl); }
+  .duel { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 40rem) {
-  .bar__links { gap: var(--space-lg); overflow-x: auto; }
+  .bar__links { gap: var(--space-md); }
   .bar__links a { font-size: var(--text-md); }
+  .wordmark { font-size: var(--text-lg); }
+  .hero__actions .btn, .close__act .btn { width: 100%; }
+  .duel__side { padding-inline: var(--space-lg); }
+  .duel__side h3 { font-size: var(--text-2xl); }
+  .duel li { padding-left: var(--space-xl); font-size: var(--text-md); }
   .bar__in { gap: var(--space-md); }
   .counter { padding-inline: var(--space-lg); }
-  .counter__row { grid-template-columns: minmax(0, 1fr) auto; row-gap: var(--space-sm); }
-  .counter__row .btn { grid-column: 1 / -1; }
+  .counter__row { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-sm); }
+  .counter__fields { min-height: 0; }
   .help__rows > div { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xs); }
-  .duel thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  .duel, .duel tbody, .duel tr, .duel tbody th, .duel td { display: block; width: auto; }
-  .duel tr { margin-bottom: var(--space-lg); border-top: var(--rule-bar) solid var(--color-rule); }
-  .duel tbody th { height: auto; padding: var(--space-md) 0 var(--space-xs); color: var(--color-ink); }
-  .duel tbody td, .duel tbody td + td { display: grid; grid-template-columns: 6rem minmax(0, 1fr); align-items: center; height: auto; border-left: 0; }
-  .duel td::before { content: attr(data-label); font-size: var(--text-sm); font-weight: 700; color: var(--color-ink-2); }
-  .duel td:nth-child(2)::before { color: var(--color-accent); }
-  .duel td:nth-child(3)::before { color: var(--color-accent-2); }
-  .duel tr.is-lit td::before { color: var(--color-accent-ink); }
 }

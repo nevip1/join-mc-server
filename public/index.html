@@ -15,9 +15,9 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top" data-top>
-  <div class="banner">
+  <div class="banner" data-banner>
     <div class="container banner__in">
-      <p>New here? You need a whitelist spot before the server lets you in. <a href="#whitelist">Get on the list</a></p>
+      <p>Whitelist first: <a href="https://discord.com/users/1134052502652846100">message @nipzys on Discord</a></p>
     </div>
   </div>
   <nav class="bar" aria-label="Main">
@@ -25,8 +25,8 @@
       <a class="wordmark" href="#main" aria-label="mc.nevip.dev, back to top">nevip</a>
       <ul class="bar__links">
         <li><a href="#whitelist">Whitelist</a></li>
-        <li><a href="#editions">Java or Bedrock</a></li>
-        <li><a href="#help">Can’t connect</a></li>
+        <li><a href="#connect">Connect</a></li>
+        <li><a href="#help">Help</a></li>
       </ul>
     </div>
   </nav>
@@ -39,24 +39,28 @@
       <h1 id="hero-title" class="hero__title">mc.<wbr>nevip.<wbr>dev</h1>
       <div class="hero__foot">
         <div class="hero__text">
-          <p class="lead">Every Minecraft version can join, on Java or Bedrock, once you’re whitelisted.</p>
+          <p class="lead">Java or Bedrock, any version. Get whitelisted on Discord first.</p>
           <div class="hero__actions">
-            <button class="btn" type="button" data-copy="nipzys" data-status="hero-status" data-done="Copied nipzys. Paste it into Add Friend on Discord.">Copy @nipzys</button>
+            <a class="btn" href="https://discord.com/users/1134052502652846100">Message @nipzys on Discord</a>
           </div>
-          <p class="status" id="hero-status" role="status"></p>
         </div>
 
-        <div class="counter well crt" role="group" aria-label="What to type in, by edition">
+        <div class="counter well crt" role="group" aria-label="What to type into Minecraft">
           <div class="counter__row">
             <p class="counter__ed">Java</p>
-            <p class="counter__what"><span class="counter__word">Address only</span></p>
+            <dl class="counter__fields">
+              <div><dt>Server address</dt><dd>mc.nevip.dev</dd></div>
+            </dl>
             <button class="btn btn--secondary" type="button" data-copy="mc.nevip.dev" data-status="java-status" data-done="Copied. Paste it into Server Address.">Copy address</button>
             <p class="status counter__status" id="java-status" role="status"></p>
           </div>
           <div class="counter__row">
             <p class="counter__ed">Bedrock</p>
-            <p class="counter__what"><span class="figure">19132</span><span class="unit">port</span></p>
-            <button class="btn btn--secondary" type="button" data-copy="mc.nevip.dev" data-status="bedrock-status" data-done="Copied. Paste it into Server Address, port 19132.">Copy address</button>
+            <dl class="counter__fields">
+              <div><dt>Server address</dt><dd>mc.nevip.dev</dd></div>
+              <div><dt>Port</dt><dd class="figure">19132</dd></div>
+            </dl>
+            <button class="btn btn--secondary" type="button" data-copy="mc.nevip.dev" data-status="bedrock-status" data-done="Copied. Paste it into Server Address, and set Port to 19132.">Copy address</button>
             <p class="status counter__status" id="bedrock-status" role="status"></p>
           </div>
         </div>
@@ -66,11 +70,11 @@
 
   <section class="steps" id="whitelist" aria-labelledby="whitelist-title">
     <div class="container">
-      <h2 id="whitelist-title">Ask nipzys before you join</h2>
+      <h2 id="whitelist-title">Get whitelisted first</h2>
       <ol class="steps__list">
         <li>
-          <h3>Find nipzys</h3>
-          <p>Add them as a friend on Discord.</p>
+          <h3>Message nipzys</h3>
+          <p><a class="link" href="https://discord.com/users/1134052502652846100">Open their Discord profile</a> and send a friend request.</p>
         </li>
         <li>
           <h3>Send your in-game name</h3>
@@ -78,54 +82,38 @@
         </li>
         <li>
           <h3>Wait for the yes</h3>
-          <p>Once you’re on the list, add the server.</p>
+          <p>Then add the server, below.</p>
         </li>
       </ol>
     </div>
   </section>
 
-  <section class="editions" id="editions" aria-labelledby="editions-title">
+  <section class="connect" id="connect" aria-labelledby="connect-title">
     <div class="container">
       <div class="head-split">
-        <h2 id="editions-title">Same address, two editions</h2>
-        <p class="lead">Follow the column for your game.</p>
+        <h2 id="connect-title">Then add the server</h2>
+        <p class="lead">Follow the list for the edition you play.</p>
       </div>
-      <table class="duel">
-        <thead>
-          <tr>
-            <td></td>
-            <th scope="col" class="duel__java">Java</th>
-            <th scope="col" class="duel__bedrock">Bedrock</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Open</th>
-            <td data-label="Java">Multiplayer</td>
-            <td data-label="Bedrock">Play, then the Servers tab</td>
-          </tr>
-          <tr>
-            <th scope="row">Click</th>
-            <td data-label="Java">Add Server</td>
-            <td data-label="Bedrock">Add Server</td>
-          </tr>
-          <tr>
-            <th scope="row">Server address</th>
-            <td data-label="Java" class="duel__addr">mc.nevip.dev</td>
-            <td data-label="Bedrock" class="duel__addr">mc.nevip.dev</td>
-          </tr>
-          <tr class="is-lit">
-            <th scope="row">Port</th>
-            <td data-label="Java">Nothing to enter</td>
-            <td data-label="Bedrock"><span class="figure">19132</span></td>
-          </tr>
-          <tr>
-            <th scope="row">Then</th>
-            <td data-label="Java">Done, then Join Server</td>
-            <td data-label="Bedrock">Save, then pick it from the list</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="duel">
+        <div class="duel__side duel__side--java">
+          <h3>Java</h3>
+          <ol start="4">
+            <li>Open <b>Multiplayer</b></li>
+            <li>Click <b>Add Server</b></li>
+            <li>Server Address: <b>mc.nevip.dev</b></li>
+            <li>Click <b>Done</b>, then <b>Join Server</b></li>
+          </ol>
+        </div>
+        <div class="duel__side duel__side--bedrock">
+          <h3>Bedrock</h3>
+          <ol start="4">
+            <li>Open <b>Play</b>, then the <b>Servers</b> tab</li>
+            <li>Tap <b>Add Server</b></li>
+            <li>Server Address: <b>mc.nevip.dev</b><br>Port: <b>19132</b></li>
+            <li>Tap <b>Save</b>, then tap the server</li>
+          </ol>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -147,7 +135,7 @@
       <dl class="help__rows">
         <div>
           <dt>“You are not white-listed”</dt>
-          <dd>You’re not on the list yet. Message nipzys your exact in-game name.</dd>
+          <dd>You’re not on the list yet. <a class="link" href="https://discord.com/users/1134052502652846100">Message nipzys</a> your exact in-game name.</dd>
         </div>
         <div>
           <dt>Bedrock can’t find it</dt>
@@ -167,11 +155,9 @@
 
   <section class="close crt" aria-labelledby="close-title">
     <div class="container close__in">
-      <h2 id="close-title">Ask first, then hop on</h2>
+      <h2 id="close-title">Not whitelisted yet?</h2>
       <div class="close__act">
-        <button class="btn" type="button" data-copy="nipzys" data-status="close-status" data-done="Copied nipzys. Paste it into Add Friend on Discord.">Copy @nipzys</button>
-        <a class="link" href="https://discord.com/app">Open Discord</a>
-        <p class="status" id="close-status" role="status"></p>
+        <a class="btn" href="https://discord.com/users/1134052502652846100">Message @nipzys on Discord</a>
       </div>
     </div>
   </section>
@@ -202,6 +188,10 @@
 
   // Banner tucks away while scrolling down, comes back on the way up.
   const top = document.querySelector('[data-top]');
+  const banner = document.querySelector('[data-banner]');
+  const fit = () => top.style.setProperty('--banner-h', banner.offsetHeight + 'px');
+  fit();
+  window.addEventListener('resize', fit, { passive: true });
   let last = window.scrollY, ticking = false;
   window.addEventListener('scroll', () => {
     if (ticking) return;
