@@ -1,0 +1,1 @@
+{ "scanned": "2026-12-11", "findings": { "fonts": "none", "palette": "none", "motion": "none", "spacing": "none", "framework": "none (README.md only: 'join-mc-server')" }, "preserve": [], "introduce": ["shape", "theme", "gates", "hero discipline", "slots"] }

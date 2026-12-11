@@ -1,0 +1,30 @@
+[
+ {
+  "shape": "Marquee Hero",
+  "theme": "arcade",
+  "axes": "dark/pixel/chromatic-ember",
+  "hero": "Counter",
+  "nav": "banner over a retracting bar",
+  "footer": "colophon block",
+  "imagery": "photographs, library 1, tint accent",
+  "photos": [
+   "ASUS_ROG_Strix_G15_(G513QY-HQ012T)-top_keyboard_WASD_PNr°0888.jpg"
+  ],
+  "entry": "none",
+  "fingerprint": "marquee/counter/banner/colophon/arcade/words",
+  "sections": [
+   "Hero (Counter)",
+   "Steps",
+   "Two-player comparison (Table)",
+   "Showcase",
+   "Rows",
+   "Band",
+   "Footer"
+  ],
+  "signature": "the Java address as the marquee, the Bedrock port in Silkscreen",
+  "waived": [],
+  "prompt": "mc join tutorial site, java + bedrock address, whitelist via discord",
+  "date": "2026-12-11",
+  "mode": "build"
+ }
+]

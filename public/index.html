@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join mc.nevip.dev: get whitelisted, then connect on Java or Bedrock</title>
+<meta name="description" content="How to join the mc.nevip.dev Minecraft server on Java or Bedrock, any version, after nipzys whitelists you on Discord.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Chivo:wght@400;700;900&family=Silkscreen:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" data-top>
+  <div class="banner">
+    <div class="container banner__in">
+      <p>New here? You need a whitelist spot before the server lets you in. <a href="#whitelist">Get on the list</a></p>
+    </div>
+  </div>
+  <nav class="bar" aria-label="Main">
+    <div class="container bar__in">
+      <a class="wordmark" href="#main" aria-label="mc.nevip.dev, back to top">nevip</a>
+      <ul class="bar__links">
+        <li><a href="#whitelist">Whitelist</a></li>
+        <li><a href="#editions">Java or Bedrock</a></li>
+        <li><a href="#help">Can’t connect</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero__in">
+      <h1 id="hero-title" class="hero__title">mc.<wbr>nevip.<wbr>dev</h1>
+      <div class="hero__foot">
+        <div class="hero__text">
+          <p class="lead">Every Minecraft version can join, on Java or Bedrock, once you’re whitelisted.</p>
+          <div class="hero__actions">
+            <button class="btn" type="button" data-copy="nipzys" data-status="hero-status" data-done="Copied nipzys. Paste it into Add Friend on Discord.">Copy @nipzys</button>
+          </div>
+          <p class="status" id="hero-status" role="status"></p>
+        </div>
+
+        <div class="counter well crt" role="group" aria-label="What to type in, by edition">
+          <div class="counter__row">
+            <p class="counter__ed">Java</p>
+            <p class="counter__what"><span class="counter__word">Address only</span></p>
+            <button class="btn btn--secondary" type="button" data-copy="mc.nevip.dev" data-status="java-status" data-done="Copied. Paste it into Server Address.">Copy address</button>
+            <p class="status counter__status" id="java-status" role="status"></p>
+          </div>
+          <div class="counter__row">
+            <p class="counter__ed">Bedrock</p>
+            <p class="counter__what"><span class="figure">19132</span><span class="unit">port</span></p>
+            <button class="btn btn--secondary" type="button" data-copy="mc.nevip.dev" data-status="bedrock-status" data-done="Copied. Paste it into Server Address, port 19132.">Copy address</button>
+            <p class="status counter__status" id="bedrock-status" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="whitelist" aria-labelledby="whitelist-title">
+    <div class="container">
+      <h2 id="whitelist-title">Ask nipzys before you join</h2>
+      <ol class="steps__list">
+        <li>
+          <h3>Find nipzys</h3>
+          <p>Add them as a friend on Discord.</p>
+        </li>
+        <li>
+          <h3>Send your in-game name</h3>
+          <p>Your Java username, or your Xbox gamertag if you play Bedrock.</p>
+        </li>
+        <li>
+          <h3>Wait for the yes</h3>
+          <p>Once you’re on the list, add the server.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="editions" id="editions" aria-labelledby="editions-title">
+    <div class="container">
+      <div class="head-split">
+        <h2 id="editions-title">Same address, two editions</h2>
+        <p class="lead">Follow the column for your game.</p>
+      </div>
+      <table class="duel">
+        <thead>
+          <tr>
+            <td></td>
+            <th scope="col" class="duel__java">Java</th>
+            <th scope="col" class="duel__bedrock">Bedrock</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Open</th>
+            <td data-label="Java">Multiplayer</td>
+            <td data-label="Bedrock">Play, then the Servers tab</td>
+          </tr>
+          <tr>
+            <th scope="row">Click</th>
+            <td data-label="Java">Add Server</td>
+            <td data-label="Bedrock">Add Server</td>
+          </tr>
+          <tr>
+            <th scope="row">Server address</th>
+            <td data-label="Java" class="duel__addr">mc.nevip.dev</td>
+            <td data-label="Bedrock" class="duel__addr">mc.nevip.dev</td>
+          </tr>
+          <tr class="is-lit">
+            <th scope="row">Port</th>
+            <td data-label="Java">Nothing to enter</td>
+            <td data-label="Bedrock"><span class="figure">19132</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Then</th>
+            <td data-label="Java">Done, then Join Server</td>
+            <td data-label="Bedrock">Save, then pick it from the list</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="spawn" aria-labelledby="spawn-title">
+    <div class="container">
+      <div class="head-split">
+        <h2 id="spawn-title">See you in spawn</h2>
+        <p class="lead">Say hi in chat, then find a spot to build.</p>
+      </div>
+      <figure class="shot crt" data-slot="world" data-alt="A screenshot from the server: spawn, or a build players are proud of, landscape 21:9">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/ASUS_ROG_Strix_G15_%28G513QY-HQ012T%29-top_keyboard_WASD_PNr%C2%B00888.jpg/1920px-ASUS_ROG_Strix_G15_%28G513QY-HQ012T%29-top_keyboard_WASD_PNr%C2%B00888.jpg" srcset="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/ASUS_ROG_Strix_G15_%28G513QY-HQ012T%29-top_keyboard_WASD_PNr%C2%B00888.jpg/960px-ASUS_ROG_Strix_G15_%28G513QY-HQ012T%29-top_keyboard_WASD_PNr%C2%B00888.jpg 960w, https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/ASUS_ROG_Strix_G15_%28G513QY-HQ012T%29-top_keyboard_WASD_PNr%C2%B00888.jpg/1280px-ASUS_ROG_Strix_G15_%28G513QY-HQ012T%29-top_keyboard_WASD_PNr%C2%B00888.jpg 1280w, https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/ASUS_ROG_Strix_G15_%28G513QY-HQ012T%29-top_keyboard_WASD_PNr%C2%B00888.jpg/1920px-ASUS_ROG_Strix_G15_%28G513QY-HQ012T%29-top_keyboard_WASD_PNr%C2%B00888.jpg 1920w" sizes="(min-width: 90rem) 1312px, 100vw" width="3216" height="2173" alt="Backlit WASD keys on a dark keyboard" loading="lazy" style="object-position: 50% 45%">
+      </figure>
+    </div>
+  </section>
+
+  <section class="help" id="help" aria-labelledby="help-title">
+    <div class="container help__in">
+      <h2 id="help-title">Can’t connect?</h2>
+      <dl class="help__rows">
+        <div>
+          <dt>“You are not white-listed”</dt>
+          <dd>You’re not on the list yet. Message nipzys your exact in-game name.</dd>
+        </div>
+        <div>
+          <dt>Bedrock can’t find it</dt>
+          <dd>Check the port reads 19132 and the address has no spaces.</dd>
+        </div>
+        <div>
+          <dt>No Add Server button</dt>
+          <dd>Xbox, PlayStation and Switch hide it. Join from a phone, tablet or PC.</dd>
+        </div>
+        <div>
+          <dt>Which version do I need?</dt>
+          <dd>Any. Join from whatever version you already play.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="close crt" aria-labelledby="close-title">
+    <div class="container close__in">
+      <h2 id="close-title">Ask first, then hop on</h2>
+      <div class="close__act">
+        <button class="btn" type="button" data-copy="nipzys" data-status="close-status" data-done="Copied nipzys. Paste it into Add Friend on Discord.">Copy @nipzys</button>
+        <a class="link" href="https://discord.com/app">Open Discord</a>
+        <p class="status" id="close-status" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="container foot__in">
+    <p class="wordmark foot__mark">nevip</p>
+    <p class="foot__colophon">A Minecraft server run by nipzys, open to Java and Bedrock players on the whitelist. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+    <p class="foot__credits" data-credits>Photographs: <a href="https://commons.wikimedia.org/wiki/File:ASUS_ROG_Strix_G15_(G513QY-HQ012T)-top_keyboard_WASD_PNr%C2%B00888.jpg">D-Kuru</a> (CC BY-SA 4.0, Wikimedia Commons)</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // Copy buttons: say "copied" only once the clipboard confirms it.
+  const say = (id, text) => { const el = document.getElementById(id); if (el) el.textContent = text; };
+  document.querySelectorAll('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.status;
+      if (!navigator.clipboard) { say(id, 'Copying isn’t available here. Select the text and copy it by hand.'); return; }
+      navigator.clipboard.writeText(btn.dataset.copy)
+        .then(() => say(id, btn.dataset.done))
+        .catch(() => say(id, 'Copying didn’t work here. Select the text and copy it by hand.'));
+    });
+  });
+
+  // Banner tucks away while scrolling down, comes back on the way up.
+  const top = document.querySelector('[data-top]');
+  let last = window.scrollY, ticking = false;
+  window.addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const y = window.scrollY;
+      top.classList.toggle('is-tucked', y > 80 && y > last);
+      last = y;
+      ticking = false;
+    });
+  }, { passive: true });
+  top.addEventListener('focusin', () => top.classList.remove('is-tucked'));
+})();
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
